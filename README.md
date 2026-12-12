@@ -66,7 +66,8 @@ flowchart TD
 
               ### Retail Sales Dashboard
 
-              ![Retail Sales Dashboard](<Screenshot 2026-12-11 093509.png>)
+              ![Retail Sales Dashboard]
+              (Screenshot%202026-12-11%20093509.png>)
 
               ### Power BI Report
 
