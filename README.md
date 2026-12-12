@@ -62,13 +62,13 @@ flowchart TD
 
 &nbsp;
 
-              ## Power BI Dashboard Screenshots
+## Power BI Dashboard Screenshots
 
-              ### Retail Sales Dashboard
+### Retail Sales Dashboard
 
-              ![Retail Sales Dashboard](https://raw.githubusercontent.com/Shivam2357-DataAE/online-retail-data-engineering/main/Screenshot%202026-12-11%20093509.png)
+![Retail Sales Dashboard](https://raw.githubusercontent.com/Shivam2357-DataAE/online-retail-data-engineering/main/Screenshot%202026-12-11%20093509.png)
 
-              ### Power BI Report
+### Power BI Report
 
-              [Download Power BI Dashboard](<shivam.pbix>)
+[Download Power BI Dashboard](<shivam.pbix>)
               
