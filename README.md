@@ -58,6 +58,8 @@ flowchart TD
 
     N[Data Quality Checks] --> M
     O[logger] --> M
+    P[Schema Validation] --> N
+    Q[Data Reconciliation] --> N
 ```
 
 &nbsp;
