@@ -23,8 +23,9 @@ __pycache__/
 # Credentials
 .env
 
+
 /bronze/
-/gold/
+
 /quarantine/
 /silver/
 /wrongbronze/
